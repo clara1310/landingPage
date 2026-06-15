@@ -18,4 +18,7 @@
 <body>
 <header class="container">
     <h1>Bem-vindo à Nossa Landing Page</h1>
-</header>
+    <h2>o objetivo desta landing é apresentar
+        o uso de comandos do github </h2>
+</header>       
+ 
